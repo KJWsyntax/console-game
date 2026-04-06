@@ -1,0 +1,15 @@
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/bin/Debug/net10.0/console-game
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/bin/Debug/net10.0/console-game.deps.json
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/bin/Debug/net10.0/console-game.runtimeconfig.json
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/bin/Debug/net10.0/console-game.dll
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/bin/Debug/net10.0/console-game.pdb
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/obj/Debug/net10.0/console-game.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/obj/Debug/net10.0/console-game.AssemblyInfoInputs.cache
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/obj/Debug/net10.0/console-game.AssemblyInfo.cs
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/obj/Debug/net10.0/console-game.csproj.CoreCompileInputs.cache
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/obj/Debug/net10.0/console-game.sourcelink.json
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/obj/Debug/net10.0/console-game.dll
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/obj/Debug/net10.0/refint/console-game.dll
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/obj/Debug/net10.0/console-game.pdb
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/obj/Debug/net10.0/console-game.genruntimeconfig.cache
+/Users/kemiwilloughby/Library/Mobile Documents/com~apple~CloudDocs/Bootcamp/console-game/obj/Debug/net10.0/ref/console-game.dll
